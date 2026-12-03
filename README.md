@@ -17,7 +17,14 @@ This repo collects everything used to prepare for the exam in one place:
 notes/       Topic notes, one file per exam section
 labs/        Hands-on exercises (mongosh scripts, configs)
 practice/    Practice questions and review
+references/  Cheat sheets and reference material
 ```
+
+## References
+
+Study references used in notes, quizzes and practice exams:
+
+- [MongoDB CRUD Operators](references/MongoDB_CRUD_Operators.xlsx): CRUD methods, query and update operators, projection and cursor methods, and write options, with exam traps and Oracle analogies. Sheets: CRUD Methods, Query Operators, Update Operators, Projection & Cursor, Write Options.
 
 ## Resources
 
